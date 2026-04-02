@@ -1,0 +1,112 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fcfaf2;
+    color: #2c3e2c;
+    line-height: 1.6;
+    text-align: center;
+}
+
+header {
+    background-color: #1b3d17;
+    color: #fff;
+    padding: 60px 20px;
+    border-bottom: 8px solid #c5a059;
+}
+
+.farm-logo {
+    width: 280px;
+    border: 4px solid #c5a059;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1 { font-size: 2.5rem; margin-top: 15px; text-transform: uppercase; }
+.gold-text { color: #c5a059; font-style: italic; font-weight: bold; }
+
+.main-content { max-width: 1100px; margin: auto; padding: 50px 20px; }
+
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 50px 0;
+}
+
+/* --- INTERACTIVE CARDS --- */
+.product-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 40px;
+    width: 340px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Smooth pop-up effect */
+}
+
+.product-card:hover {
+    transform: translateY(-20px); /* Lifts higher on hover */
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+    border-color: #c5a059;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #c5a059;
+    color: white;
+    font-size: 0.7rem;
+    padding: 5px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.main-icon { font-size: 70px; margin-bottom: 10px; }
+.price-tag { font-size: 1.5rem; font-weight: bold; color: #1b3d17; margin: 15px 0; }
+
+.whatsapp-btn {
+    display: block;
+    background-color: #25D366;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background 0.3s;
+}
+
+.whatsapp-btn:hover { background-color: #128c7e; }
+
+.other-products { background: #eff4ef; padding: 30px; border-radius: 15px; margin: 40px 0; }
+.chip-container { display: flex; justify-content: center; gap: 15px; margin-top: 15px; }
+.chip { background: #fff; padding: 8px 15px; border-radius: 20px; font-weight: bold; border: 1px solid #c5a059; }
+
+/* --- LOCATION HOVER --- */
+.map-hover-link {
+    display: inline-block;
+    color: #1b3d17;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.map-hover-link:hover {
+    color: #c5a059;
+    transform: scale(1.1); /* Slightly enlarges */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+footer { padding: 40px; color: #888; border-top: 1px solid #eee; }
